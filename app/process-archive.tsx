@@ -48,9 +48,13 @@ export function ProcessArchive({lang}:{lang:EditorialLang}){
    {date:"2026.09.25",type:zh?"文本设计":"NARRATIVE DESIGN",title:zh?"Maya 书店交互文本设计":"Maya bookshop interaction design",body:zh?"以书店 NPC Maya 为例，拆解初见、闲聊、关系互动与任务认可的文本分支。":"A branching dialogue map for the bookshop NPC Maya, covering first contact, small talk, relationship scenes and task recognition.",author:"山梨之心",image:null,file:null,zhFile:"/process/week3-text-design-2.pdf",enFile:"/process/week3-text-design-2-en.pdf"},
    {date:"2026.09.25",type:zh?"文本示例":"DIALOGUE SAMPLE",title:zh?"石泳琪交互文本示例":"Shiyongqi interaction sample",body:zh?"从初次见面到深入交流与获取认可，展示餐厅角色石泳琪的完整互动语气与触发结构。":"A complete interaction sample for the restaurant character Shiyongqi, from first meeting to deeper conversation and earned recognition.",author:"熊韬炀",image:null,file:null,zhFile:"/process/week3-text-design-example.docx",enFile:"/process/week3-text-design-example-en.docx"},
   ]},
+  {week:4,entries:[
+   {date:"2026.10",type:zh?"当前制作基线":"CURRENT PRODUCTION BASELINE",title:zh?"Dear Somewhere 五日流程与关卡设计":"Dear Somewhere · Five-day flow and level design",body:zh?"当前可制作版本的完整流程、主线故事与关卡机制。包含修订后的中文工作稿、英文翻译和原始工作稿。":"The current buildable flow, main story and level mechanics, with a revised Chinese edition, an English translation and the original working draft.",author:"HuieChen 陈慧娥",image:null,file:"/process/week0-five-day-flow-source.docx",zhFile:"/process/week0-five-day-flow-zh.docx",enFile:"/process/week0-five-day-flow-en.docx"},
+   {date:"2026.10",type:zh?"最新项目提案":"CURRENT DIGITAL PROPOSAL",title:zh?"从早期大体量方案到当前制作方向":"From the early large-scope plan to the current direction",body:zh?"把多轮迭代的原因、当前五日邮局叙事、制作边界和保留内容整理成最新提案。":"A current proposal explaining the iteration, the five-day postal narrative, the production boundary and what remains in scope.",author:"HuieChen 陈慧娥",image:null,file:null,zhFile:"/process/week0-digital-proposal-current-zh.docx",enFile:"/process/week0-digital-proposal-current-en.docx"},
+  ]},
  ];
  return <section className="editorialProcessArchive" aria-labelledby="processArchiveTitle">
-  <header><div><p className="editorialEyebrow">{zh?"项目档案 · 第 0—3 周":"PROJECT ARCHIVE · WEEKS 0–3"}</p><h1 id="processArchiveTitle">{zh?"过程":"Process"}</h1></div><p>{zh?"从第一次会议到每一次修改，记录作品如何逐渐形成。":"From the first meeting to each revision: a record of the work taking shape."}</p></header>
+  <header><div><p className="editorialEyebrow">{zh?"项目档案 · 第 0—4 周":"PROJECT ARCHIVE · WEEKS 0–4"}</p><h1 id="processArchiveTitle">{zh?"过程":"Process"}</h1></div><p>{zh?"从第一次会议到每一次修改，记录作品如何逐渐形成。":"From the first meeting to each revision: a record of the work taking shape."}</p></header>
   <nav className="archiveWeekNav" aria-label={zh?"按周浏览":"Browse by week"}>
    {weeks.map(group=><a href={`#week-${group.week}`} key={group.week}><span>{zh?`第 ${group.week} 周`:`Week ${group.week}`}</span><small>{group.entries.length} {zh?"项":"records"}</small></a>)}
   </nav>
